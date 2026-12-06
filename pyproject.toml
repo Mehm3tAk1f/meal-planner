@@ -1,0 +1,9 @@
+[project]
+name = "mealplanner"
+version = "0.3.0"
+description = "Weekly meal plans on a budget, priced with Maxima and Rimi"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

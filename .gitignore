@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Your saved plans stay on your laptop
+data/meal_plans.db
+
+# Scraped store prices stay local, only the sample is public
+data/prices/*.json
+!data/prices/sample_prices.json
+
+# Raw HTML saved by the scraper's --debug-dir
+debug_html/
+
+# API keys for the meal swap feature
+.env
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

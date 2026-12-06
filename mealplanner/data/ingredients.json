@@ -1,0 +1,1204 @@
+[
+  {
+    "key": "oats",
+    "name": "Rolled oats",
+    "category": "grains",
+    "diet": "vegan",
+    "allergens": [
+      "gluten"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 379,
+      "protein": 13,
+      "carbs": 62,
+      "fat": 7,
+      "fiber": 10
+    },
+    "search": {
+      "maxima": "auzu pārslas",
+      "rimi": "auzu pārslas"
+    },
+    "match_any": [
+      "auzu parslas"
+    ],
+    "exclude": [
+      "batonin",
+      "musli",
+      "ar "
+    ]
+  },
+  {
+    "key": "milk",
+    "name": "Milk 2.5%",
+    "unit": "ml",
+    "category": "dairy",
+    "diet": "vegetarian",
+    "allergens": [
+      "milk"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 52,
+      "protein": 3.2,
+      "carbs": 4.8,
+      "fat": 2.5,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "piens 2.5%",
+      "rimi": "piens 2.5%"
+    },
+    "match_any": [
+      "piens"
+    ],
+    "exclude": [
+      "sokol",
+      "kafij",
+      "kondens",
+      "bez laktozes"
+    ]
+  },
+  {
+    "key": "greek_yogurt",
+    "name": "Greek yogurt, plain",
+    "category": "dairy",
+    "diet": "vegetarian",
+    "allergens": [
+      "milk"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 80,
+      "protein": 8.7,
+      "carbs": 4,
+      "fat": 3,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "grieķu jogurts",
+      "rimi": "grieķu jogurts"
+    },
+    "match_any": [
+      "griek"
+    ],
+    "exclude": [
+      "zemen",
+      "vanil",
+      "ar "
+    ]
+  },
+  {
+    "key": "kefir",
+    "name": "Kefir",
+    "unit": "ml",
+    "category": "dairy",
+    "diet": "vegetarian",
+    "allergens": [
+      "milk"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 50,
+      "protein": 3,
+      "carbs": 4,
+      "fat": 2.5,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "kefīrs",
+      "rimi": "kefīrs"
+    },
+    "match_any": [
+      "kefir"
+    ],
+    "exclude": [
+      "ar "
+    ]
+  },
+  {
+    "key": "cottage_cheese",
+    "name": "Cottage cheese (biezpiens)",
+    "category": "dairy",
+    "diet": "vegetarian",
+    "allergens": [
+      "milk"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 121,
+      "protein": 17,
+      "carbs": 2,
+      "fat": 5,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "biezpiens",
+      "rimi": "biezpiens"
+    },
+    "match_any": [
+      "biezpiens"
+    ],
+    "exclude": [
+      "sierin",
+      "glaz",
+      "ar "
+    ]
+  },
+  {
+    "key": "cheese",
+    "name": "Hard cheese",
+    "category": "dairy",
+    "diet": "vegetarian",
+    "allergens": [
+      "milk"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 350,
+      "protein": 25,
+      "carbs": 1,
+      "fat": 27,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "siers",
+      "rimi": "siers"
+    },
+    "match_any": [
+      "siers"
+    ],
+    "exclude": [
+      "kausēt",
+      "sierin",
+      "krem"
+    ]
+  },
+  {
+    "key": "eggs",
+    "name": "Eggs",
+    "category": "eggs",
+    "diet": "vegetarian",
+    "allergens": [
+      "eggs"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 143,
+      "protein": 12.6,
+      "carbs": 0.7,
+      "fat": 9.5,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "olas",
+      "rimi": "olas"
+    },
+    "match_any": [
+      "olas"
+    ],
+    "exclude": [
+      "sokol",
+      "lieldien"
+    ],
+    "piece_g": 60
+  },
+  {
+    "key": "rye_bread",
+    "name": "Wholegrain rye bread",
+    "category": "bakery",
+    "diet": "vegan",
+    "allergens": [
+      "gluten"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 220,
+      "protein": 7,
+      "carbs": 42,
+      "fat": 1.5,
+      "fiber": 7
+    },
+    "search": {
+      "maxima": "rupjmaize",
+      "rimi": "rupjmaize"
+    },
+    "match_any": [
+      "rupjmaize",
+      "pilngraud"
+    ],
+    "exclude": [
+      "ar medu"
+    ]
+  },
+  {
+    "key": "tortilla",
+    "name": "Wheat tortillas",
+    "category": "bakery",
+    "diet": "vegan",
+    "allergens": [
+      "gluten"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 310,
+      "protein": 8,
+      "carbs": 52,
+      "fat": 7,
+      "fiber": 3
+    },
+    "search": {
+      "maxima": "tortiljas",
+      "rimi": "tortiljas"
+    },
+    "match_any": [
+      "tortilj"
+    ],
+    "exclude": [
+      "cips"
+    ]
+  },
+  {
+    "key": "banana",
+    "name": "Bananas",
+    "category": "fruit",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 89,
+      "protein": 1.1,
+      "carbs": 23,
+      "fat": 0.3,
+      "fiber": 2.6
+    },
+    "search": {
+      "maxima": "banāni",
+      "rimi": "banāni"
+    },
+    "match_any": [
+      "banan"
+    ],
+    "exclude": [
+      "cips",
+      "kalt"
+    ]
+  },
+  {
+    "key": "apple",
+    "name": "Apples",
+    "category": "fruit",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 52,
+      "protein": 0.3,
+      "carbs": 14,
+      "fat": 0.2,
+      "fiber": 2.4
+    },
+    "search": {
+      "maxima": "āboli",
+      "rimi": "āboli"
+    },
+    "match_any": [
+      "abol"
+    ],
+    "exclude": [
+      "sul",
+      "cips",
+      "kalt"
+    ]
+  },
+  {
+    "key": "berries_frozen",
+    "name": "Frozen berries",
+    "category": "fruit",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 50,
+      "protein": 0.7,
+      "carbs": 10,
+      "fat": 0.3,
+      "fiber": 5
+    },
+    "search": {
+      "maxima": "saldētas ogas",
+      "rimi": "saldētas ogas"
+    },
+    "match_any": [
+      "ogas",
+      "mellen",
+      "zemen"
+    ],
+    "exclude": [
+      "jogurt",
+      "saldej"
+    ]
+  },
+  {
+    "key": "peanut_butter",
+    "name": "Peanut butter",
+    "category": "spreads",
+    "diet": "vegan",
+    "allergens": [
+      "peanuts"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 590,
+      "protein": 25,
+      "carbs": 20,
+      "fat": 50,
+      "fiber": 6
+    },
+    "search": {
+      "maxima": "zemesriekstu sviests",
+      "rimi": "zemesriekstu sviests"
+    },
+    "match_any": [
+      "zemesriekstu sviest",
+      "zemesriekstu pasta"
+    ],
+    "exclude": []
+  },
+  {
+    "key": "sunflower_seeds",
+    "name": "Sunflower seeds",
+    "category": "nuts_seeds",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 584,
+      "protein": 21,
+      "carbs": 20,
+      "fat": 51,
+      "fiber": 9
+    },
+    "search": {
+      "maxima": "saulespuķu sēklas",
+      "rimi": "saulespuķu sēklas"
+    },
+    "match_any": [
+      "saulespuk"
+    ],
+    "exclude": [
+      "eļļa",
+      "ella",
+      "grauzd"
+    ]
+  },
+  {
+    "key": "walnuts",
+    "name": "Walnuts",
+    "category": "nuts_seeds",
+    "diet": "vegan",
+    "allergens": [
+      "tree_nuts"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 654,
+      "protein": 15,
+      "carbs": 14,
+      "fat": 65,
+      "fiber": 7
+    },
+    "search": {
+      "maxima": "valrieksti",
+      "rimi": "valrieksti"
+    },
+    "match_any": [
+      "valriekst"
+    ],
+    "exclude": []
+  },
+  {
+    "key": "rice",
+    "name": "Rice",
+    "category": "grains",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 360,
+      "protein": 7,
+      "carbs": 79,
+      "fat": 0.6,
+      "fiber": 1.3
+    },
+    "search": {
+      "maxima": "rīsi",
+      "rimi": "rīsi"
+    },
+    "match_any": [
+      "risi"
+    ],
+    "exclude": [
+      "piens",
+      "vafel",
+      "pud"
+    ]
+  },
+  {
+    "key": "pasta",
+    "name": "Pasta",
+    "category": "grains",
+    "diet": "vegan",
+    "allergens": [
+      "gluten"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 355,
+      "protein": 12.5,
+      "carbs": 72,
+      "fat": 1.5,
+      "fiber": 3
+    },
+    "search": {
+      "maxima": "makaroni",
+      "rimi": "makaroni"
+    },
+    "match_any": [
+      "makaron",
+      "spaget",
+      "penne"
+    ],
+    "exclude": [
+      "ar ",
+      "olu"
+    ]
+  },
+  {
+    "key": "buckwheat",
+    "name": "Buckwheat",
+    "category": "grains",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 343,
+      "protein": 13,
+      "carbs": 71,
+      "fat": 3.4,
+      "fiber": 10
+    },
+    "search": {
+      "maxima": "griķi",
+      "rimi": "griķi"
+    },
+    "match_any": [
+      "grik"
+    ],
+    "exclude": [
+      "parsl",
+      "medus"
+    ]
+  },
+  {
+    "key": "potatoes",
+    "name": "Potatoes",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 77,
+      "protein": 2,
+      "carbs": 17,
+      "fat": 0.1,
+      "fiber": 2.2
+    },
+    "search": {
+      "maxima": "kartupeļi",
+      "rimi": "kartupeļi"
+    },
+    "match_any": [
+      "kartupel"
+    ],
+    "exclude": [
+      "cips",
+      "fri",
+      "biez",
+      "salat",
+      "pankuk"
+    ]
+  },
+  {
+    "key": "red_lentils",
+    "name": "Red lentils",
+    "category": "legumes",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 340,
+      "protein": 24,
+      "carbs": 60,
+      "fat": 1.5,
+      "fiber": 11
+    },
+    "search": {
+      "maxima": "sarkanās lēcas",
+      "rimi": "sarkanās lēcas"
+    },
+    "match_any": [
+      "lecas"
+    ],
+    "exclude": [
+      "zup",
+      "makaron"
+    ]
+  },
+  {
+    "key": "chickpeas_can",
+    "name": "Chickpeas, canned (drained)",
+    "category": "legumes",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 120,
+      "protein": 7,
+      "carbs": 17,
+      "fat": 2.5,
+      "fiber": 5
+    },
+    "search": {
+      "maxima": "aunazirņi",
+      "rimi": "aunazirņi"
+    },
+    "match_any": [
+      "aunazirn"
+    ],
+    "exclude": [
+      "humus",
+      "cips",
+      "kalt"
+    ]
+  },
+  {
+    "key": "kidney_beans_can",
+    "name": "Red kidney beans, canned (drained)",
+    "category": "legumes",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 100,
+      "protein": 7,
+      "carbs": 14,
+      "fat": 0.5,
+      "fiber": 6
+    },
+    "search": {
+      "maxima": "sarkanās pupiņas",
+      "rimi": "sarkanās pupiņas"
+    },
+    "match_any": [
+      "pupin"
+    ],
+    "exclude": [
+      "zalas",
+      "kafij",
+      "cili"
+    ]
+  },
+  {
+    "key": "tofu",
+    "name": "Tofu",
+    "category": "legumes",
+    "diet": "vegan",
+    "allergens": [
+      "soy"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 144,
+      "protein": 15,
+      "carbs": 3,
+      "fat": 8.7,
+      "fiber": 2
+    },
+    "search": {
+      "maxima": "tofu",
+      "rimi": "tofu"
+    },
+    "match_any": [
+      "tofu"
+    ],
+    "exclude": [
+      "desa",
+      "majonez"
+    ]
+  },
+  {
+    "key": "soy_drink",
+    "name": "Soy drink",
+    "unit": "ml",
+    "category": "dairy_alt",
+    "diet": "vegan",
+    "allergens": [
+      "soy"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 39,
+      "protein": 3.3,
+      "carbs": 2,
+      "fat": 1.8,
+      "fiber": 0.5
+    },
+    "search": {
+      "maxima": "sojas dzēriens",
+      "rimi": "sojas dzēriens"
+    },
+    "match_any": [
+      "soj"
+    ],
+    "exclude": [
+      "sokol",
+      "vanil",
+      "merce"
+    ]
+  },
+  {
+    "key": "chicken_breast",
+    "name": "Chicken breast fillet",
+    "category": "meat",
+    "diet": "omnivore",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 110,
+      "protein": 23,
+      "carbs": 0,
+      "fat": 1.5,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "cāļa krūtiņas fileja",
+      "rimi": "cāļu krūtiņas fileja"
+    },
+    "match_any": [
+      "krutin"
+    ],
+    "exclude": [
+      "kupin",
+      "marin",
+      "grauzd",
+      "sautet",
+      "sasl"
+    ]
+  },
+  {
+    "key": "minced_meat",
+    "name": "Minced pork-beef",
+    "category": "meat",
+    "diet": "omnivore",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 250,
+      "protein": 17,
+      "carbs": 0,
+      "fat": 20,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "maltā gaļa",
+      "rimi": "maltā gaļa"
+    },
+    "match_any": [
+      "malta gala",
+      "malta liellopu",
+      "malta cuku"
+    ],
+    "exclude": [
+      "kotlet",
+      "pelmen"
+    ]
+  },
+  {
+    "key": "salmon",
+    "name": "Salmon fillet",
+    "category": "fish",
+    "diet": "pescatarian",
+    "allergens": [
+      "fish"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 208,
+      "protein": 20,
+      "carbs": 0,
+      "fat": 13,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "laša fileja",
+      "rimi": "laša fileja"
+    },
+    "match_any": [
+      "las"
+    ],
+    "exclude": [
+      "kup",
+      "sal",
+      "konserv",
+      "pastet",
+      "sviestmaiz"
+    ]
+  },
+  {
+    "key": "tuna_can",
+    "name": "Tuna in own juice, canned (drained)",
+    "category": "fish",
+    "diet": "pescatarian",
+    "allergens": [
+      "fish"
+    ],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 116,
+      "protein": 26,
+      "carbs": 0,
+      "fat": 1,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "tunzivs savā sulā",
+      "rimi": "tunzivs savā sulā"
+    },
+    "match_any": [
+      "tunzivs",
+      "tuncis"
+    ],
+    "exclude": [
+      "ella",
+      "salat",
+      "pastet"
+    ]
+  },
+  {
+    "key": "oil",
+    "name": "Rapeseed oil",
+    "unit": "ml",
+    "category": "pantry",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": true,
+    "nutrition": {
+      "kcal": 884,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "rapšu eļļa",
+      "rimi": "rapšu eļļa"
+    },
+    "match_any": [
+      "rapsu ell",
+      "saulespuku ell"
+    ],
+    "exclude": [
+      "aerosol"
+    ]
+  },
+  {
+    "key": "soy_sauce",
+    "name": "Soy sauce",
+    "unit": "ml",
+    "category": "pantry",
+    "diet": "vegan",
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "pantry": true,
+    "nutrition": {
+      "kcal": 53,
+      "protein": 8,
+      "carbs": 5,
+      "fat": 0,
+      "fiber": 0
+    },
+    "search": {
+      "maxima": "sojas mērce",
+      "rimi": "sojas mērce"
+    },
+    "match_any": [
+      "sojas merce"
+    ],
+    "exclude": []
+  },
+  {
+    "key": "garlic",
+    "name": "Garlic",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 149,
+      "protein": 6.4,
+      "carbs": 33,
+      "fat": 0.5,
+      "fiber": 2.1
+    },
+    "search": {
+      "maxima": "ķiploki",
+      "rimi": "ķiploki"
+    },
+    "match_any": [
+      "kiplok"
+    ],
+    "exclude": [
+      "merce",
+      "sal",
+      "maize",
+      "pulver",
+      "kaltet"
+    ]
+  },
+  {
+    "key": "onion",
+    "name": "Onions",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 40,
+      "protein": 1.1,
+      "carbs": 9,
+      "fat": 0.1,
+      "fiber": 1.7
+    },
+    "search": {
+      "maxima": "sīpoli",
+      "rimi": "sīpoli"
+    },
+    "match_any": [
+      "sipol"
+    ],
+    "exclude": [
+      "loki",
+      "cips",
+      "marin",
+      "zal"
+    ]
+  },
+  {
+    "key": "carrots",
+    "name": "Carrots",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 41,
+      "protein": 0.9,
+      "carbs": 10,
+      "fat": 0.2,
+      "fiber": 2.8
+    },
+    "search": {
+      "maxima": "burkāni",
+      "rimi": "burkāni"
+    },
+    "match_any": [
+      "burkan"
+    ],
+    "exclude": [
+      "sul",
+      "salat",
+      "marin"
+    ]
+  },
+  {
+    "key": "cabbage",
+    "name": "White cabbage",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 25,
+      "protein": 1.3,
+      "carbs": 6,
+      "fat": 0.1,
+      "fiber": 2.5
+    },
+    "search": {
+      "maxima": "galviņkāposti",
+      "rimi": "galviņkāposti"
+    },
+    "match_any": [
+      "kapost"
+    ],
+    "exclude": [
+      "skab",
+      "sarkan",
+      "marin",
+      "ziedkap",
+      "pekin"
+    ]
+  },
+  {
+    "key": "beetroot",
+    "name": "Beetroot",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 43,
+      "protein": 1.6,
+      "carbs": 10,
+      "fat": 0.2,
+      "fiber": 2.8
+    },
+    "search": {
+      "maxima": "bietes",
+      "rimi": "bietes"
+    },
+    "match_any": [
+      "biet"
+    ],
+    "exclude": [
+      "sul",
+      "marin",
+      "cips"
+    ]
+  },
+  {
+    "key": "cucumber",
+    "name": "Cucumbers",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 15,
+      "protein": 0.7,
+      "carbs": 3.6,
+      "fat": 0.1,
+      "fiber": 0.5
+    },
+    "search": {
+      "maxima": "gurķi",
+      "rimi": "gurķi"
+    },
+    "match_any": [
+      "gurk"
+    ],
+    "exclude": [
+      "marin",
+      "skab",
+      "sal"
+    ]
+  },
+  {
+    "key": "bell_pepper",
+    "name": "Bell peppers",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 31,
+      "protein": 1,
+      "carbs": 6,
+      "fat": 0.3,
+      "fiber": 2.1
+    },
+    "search": {
+      "maxima": "paprika",
+      "rimi": "paprika"
+    },
+    "match_any": [
+      "paprik"
+    ],
+    "exclude": [
+      "pulver",
+      "cips",
+      "marin",
+      "merce"
+    ]
+  },
+  {
+    "key": "mushrooms",
+    "name": "Champignon mushrooms",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 22,
+      "protein": 3.1,
+      "carbs": 3.3,
+      "fat": 0.3,
+      "fiber": 1
+    },
+    "search": {
+      "maxima": "šampinjoni",
+      "rimi": "šampinjoni"
+    },
+    "match_any": [
+      "sampinjon"
+    ],
+    "exclude": [
+      "marin",
+      "konserv",
+      "merce",
+      "zup"
+    ]
+  },
+  {
+    "key": "tomatoes_can",
+    "name": "Chopped tomatoes, canned",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 24,
+      "protein": 1.2,
+      "carbs": 4,
+      "fat": 0.2,
+      "fiber": 1
+    },
+    "search": {
+      "maxima": "smalcināti tomāti",
+      "rimi": "tomāti konservēti"
+    },
+    "match_any": [
+      "tomat"
+    ],
+    "exclude": [
+      "kecup",
+      "merce",
+      "sul",
+      "pasta",
+      "zup"
+    ]
+  },
+  {
+    "key": "broccoli_frozen",
+    "name": "Frozen broccoli",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 34,
+      "protein": 2.8,
+      "carbs": 7,
+      "fat": 0.4,
+      "fiber": 2.6
+    },
+    "search": {
+      "maxima": "saldēti brokoļi",
+      "rimi": "brokoļi saldēti"
+    },
+    "match_any": [
+      "brokol"
+    ],
+    "exclude": [
+      "zup",
+      "maisij"
+    ]
+  },
+  {
+    "key": "mixed_veg_frozen",
+    "name": "Frozen mixed vegetables",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 65,
+      "protein": 3,
+      "carbs": 10,
+      "fat": 0.5,
+      "fiber": 4
+    },
+    "search": {
+      "maxima": "saldēts dārzeņu maisījums",
+      "rimi": "dārzeņu maisījums"
+    },
+    "match_any": [
+      "darzen"
+    ],
+    "exclude": [
+      "zup",
+      "cips",
+      "sul",
+      "merce"
+    ]
+  },
+  {
+    "key": "spinach_frozen",
+    "name": "Frozen spinach",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 23,
+      "protein": 2.9,
+      "carbs": 3.6,
+      "fat": 0.4,
+      "fiber": 2.2
+    },
+    "search": {
+      "maxima": "saldēti spināti",
+      "rimi": "spināti saldēti"
+    },
+    "match_any": [
+      "spinat"
+    ],
+    "exclude": [
+      "pica",
+      "makaron",
+      "pankuk"
+    ]
+  },
+  {
+    "key": "peas_frozen",
+    "name": "Frozen green peas",
+    "category": "vegetables",
+    "diet": "vegan",
+    "allergens": [],
+    "pantry": false,
+    "nutrition": {
+      "kcal": 80,
+      "protein": 5,
+      "carbs": 14,
+      "fat": 0.4,
+      "fiber": 5
+    },
+    "search": {
+      "maxima": "saldēti zaļie zirnīši",
+      "rimi": "zaļie zirnīši saldēti"
+    },
+    "match_any": [
+      "zirnis",
+      "zirnisi",
+      "zirni"
+    ],
+    "exclude": [
+      "konserv",
+      "cips",
+      "aunazirn"
+    ]
+  }
+]

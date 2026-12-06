@@ -1,0 +1,845 @@
+{
+  "scraped_at": "2026-12-05T00:00:00+02:00",
+  "is_sample": true,
+  "note": "Made-up demo prices in the right ballpark for Riga, December 2026. Run the scraper for real ones.",
+  "products": [
+    {
+      "store": "maxima",
+      "ingredient": "oats",
+      "product_id": "sample-maxima-oats",
+      "name": "Auzu pārslas 500g",
+      "price_eur": 0.99,
+      "pack_g": 500,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "oats",
+      "product_id": "sample-rimi-oats",
+      "name": "Auzu pārslas Rimi 500g",
+      "price_eur": 1.09,
+      "pack_g": 500,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "milk",
+      "product_id": "sample-maxima-milk",
+      "name": "Piens 2.5% 1l",
+      "price_eur": 1.19,
+      "pack_g": 1000,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "milk",
+      "product_id": "sample-rimi-milk",
+      "name": "Piens 2.5% Rimi 1l",
+      "price_eur": 1.15,
+      "pack_g": 1000,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "greek_yogurt",
+      "product_id": "sample-maxima-greek_yogurt",
+      "name": "Jogurts Grieķu bez piedevām 400g",
+      "price_eur": 1.49,
+      "pack_g": 400,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "greek_yogurt",
+      "product_id": "sample-rimi-greek_yogurt",
+      "name": "Grieķu jogurts bez piedevām 400g",
+      "price_eur": 1.59,
+      "pack_g": 400,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "kefir",
+      "product_id": "sample-maxima-kefir",
+      "name": "Kefīrs 2.5% 1l",
+      "price_eur": 1.35,
+      "pack_g": 1000,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "kefir",
+      "product_id": "sample-rimi-kefir",
+      "name": "Kefīrs 2.5% Rimi 1l",
+      "price_eur": 1.29,
+      "pack_g": 1000,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "cottage_cheese",
+      "product_id": "sample-maxima-cottage_cheese",
+      "name": "Biezpiens 5% 400g",
+      "price_eur": 2.39,
+      "pack_g": 400,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "cottage_cheese",
+      "product_id": "sample-rimi-cottage_cheese",
+      "name": "Biezpiens 5% Rimi 400g",
+      "price_eur": 2.49,
+      "pack_g": 400,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "cheese",
+      "product_id": "sample-maxima-cheese",
+      "name": "Siers puscietais šķēlēs 200g",
+      "price_eur": 2.29,
+      "pack_g": 200,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "cheese",
+      "product_id": "sample-rimi-cheese",
+      "name": "Siers puscietais Rimi 200g",
+      "price_eur": 2.19,
+      "pack_g": 200,
+      "allergens": [
+        "milk"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "eggs",
+      "product_id": "sample-maxima-eggs",
+      "name": "Olas M izmērs 10gab.",
+      "price_eur": 2.79,
+      "pack_g": 600,
+      "allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "eggs",
+      "product_id": "sample-rimi-eggs",
+      "name": "Olas M Rimi 10gab.",
+      "price_eur": 2.69,
+      "pack_g": 600,
+      "allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "rye_bread",
+      "product_id": "sample-maxima-rye_bread",
+      "name": "Rupjmaize 400g",
+      "price_eur": 1.39,
+      "pack_g": 400,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "rye_bread",
+      "product_id": "sample-rimi-rye_bread",
+      "name": "Rupjmaize Rimi 400g",
+      "price_eur": 1.29,
+      "pack_g": 400,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "tortilla",
+      "product_id": "sample-maxima-tortilla",
+      "name": "Kviešu tortiljas 6gab. 370g",
+      "price_eur": 1.79,
+      "pack_g": 370,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "tortilla",
+      "product_id": "sample-rimi-tortilla",
+      "name": "Tortiljas kviešu Rimi 370g",
+      "price_eur": 1.69,
+      "pack_g": 370,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "banana",
+      "product_id": "sample-maxima-banana",
+      "name": "Banāni kg",
+      "price_eur": 1.49,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "banana",
+      "product_id": "sample-rimi-banana",
+      "name": "Banāni kg",
+      "price_eur": 1.45,
+      "pack_g": 1000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "apple",
+      "product_id": "sample-maxima-apple",
+      "name": "Āboli Ligol kg",
+      "price_eur": 1.69,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "apple",
+      "product_id": "sample-rimi-apple",
+      "name": "Āboli Latvijas kg",
+      "price_eur": 1.79,
+      "pack_g": 1000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "berries_frozen",
+      "product_id": "sample-maxima-berries_frozen",
+      "name": "Saldētas meža ogas 400g",
+      "price_eur": 2.49,
+      "pack_g": 400
+    },
+    {
+      "store": "rimi",
+      "ingredient": "berries_frozen",
+      "product_id": "sample-rimi-berries_frozen",
+      "name": "Ogu maisījums saldēts Rimi 400g",
+      "price_eur": 2.29,
+      "pack_g": 400
+    },
+    {
+      "store": "maxima",
+      "ingredient": "peanut_butter",
+      "product_id": "sample-maxima-peanut_butter",
+      "name": "Zemesriekstu sviests 350g",
+      "price_eur": 2.99,
+      "pack_g": 350,
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "peanut_butter",
+      "product_id": "sample-rimi-peanut_butter",
+      "name": "Zemesriekstu sviests Rimi 350g",
+      "price_eur": 3.19,
+      "pack_g": 350,
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "sunflower_seeds",
+      "product_id": "sample-maxima-sunflower_seeds",
+      "name": "Saulespuķu sēklas lobītas 200g",
+      "price_eur": 0.99,
+      "pack_g": 200
+    },
+    {
+      "store": "rimi",
+      "ingredient": "sunflower_seeds",
+      "product_id": "sample-rimi-sunflower_seeds",
+      "name": "Saulespuķu sēklas Rimi 200g",
+      "price_eur": 1.05,
+      "pack_g": 200
+    },
+    {
+      "store": "maxima",
+      "ingredient": "walnuts",
+      "product_id": "sample-maxima-walnuts",
+      "name": "Valrieksti 100g",
+      "price_eur": 2.19,
+      "pack_g": 100,
+      "allergens": [
+        "tree_nuts"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "walnuts",
+      "product_id": "sample-rimi-walnuts",
+      "name": "Valrieksti Rimi 100g",
+      "price_eur": 1.99,
+      "pack_g": 100,
+      "allergens": [
+        "tree_nuts"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "rice",
+      "product_id": "sample-maxima-rice",
+      "name": "Rīsi garengraudu 1kg",
+      "price_eur": 1.89,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "rice",
+      "product_id": "sample-rimi-rice",
+      "name": "Rīsi garengraudu Rimi 1kg",
+      "price_eur": 1.79,
+      "pack_g": 1000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "pasta",
+      "product_id": "sample-maxima-pasta",
+      "name": "Makaroni spageti 500g",
+      "price_eur": 0.95,
+      "pack_g": 500,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "pasta",
+      "product_id": "sample-rimi-pasta",
+      "name": "Makaroni penne Rimi 500g",
+      "price_eur": 0.89,
+      "pack_g": 500,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "buckwheat",
+      "product_id": "sample-maxima-buckwheat",
+      "name": "Griķi 800g",
+      "price_eur": 1.79,
+      "pack_g": 800
+    },
+    {
+      "store": "rimi",
+      "ingredient": "buckwheat",
+      "product_id": "sample-rimi-buckwheat",
+      "name": "Griķi Rimi 800g",
+      "price_eur": 1.85,
+      "pack_g": 800
+    },
+    {
+      "store": "maxima",
+      "ingredient": "potatoes",
+      "product_id": "sample-maxima-potatoes",
+      "name": "Kartupeļi 2kg",
+      "price_eur": 1.79,
+      "pack_g": 2000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "potatoes",
+      "product_id": "sample-rimi-potatoes",
+      "name": "Kartupeļi Latvijas 2kg",
+      "price_eur": 1.99,
+      "pack_g": 2000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "red_lentils",
+      "product_id": "sample-maxima-red_lentils",
+      "name": "Sarkanās lēcas 500g",
+      "price_eur": 1.89,
+      "pack_g": 500
+    },
+    {
+      "store": "rimi",
+      "ingredient": "red_lentils",
+      "product_id": "sample-rimi-red_lentils",
+      "name": "Lēcas sarkanās Rimi 500g",
+      "price_eur": 1.99,
+      "pack_g": 500
+    },
+    {
+      "store": "maxima",
+      "ingredient": "chickpeas_can",
+      "product_id": "sample-maxima-chickpeas_can",
+      "name": "Aunazirņi konservēti 400g (240g bez šķidruma)",
+      "price_eur": 0.89,
+      "pack_g": 240
+    },
+    {
+      "store": "rimi",
+      "ingredient": "chickpeas_can",
+      "product_id": "sample-rimi-chickpeas_can",
+      "name": "Aunazirņi Rimi 400g (240g bez šķidruma)",
+      "price_eur": 0.95,
+      "pack_g": 240
+    },
+    {
+      "store": "maxima",
+      "ingredient": "kidney_beans_can",
+      "product_id": "sample-maxima-kidney_beans_can",
+      "name": "Sarkanās pupiņas konservētas 400g (240g bez šķidruma)",
+      "price_eur": 0.85,
+      "pack_g": 240
+    },
+    {
+      "store": "rimi",
+      "ingredient": "kidney_beans_can",
+      "product_id": "sample-rimi-kidney_beans_can",
+      "name": "Sarkanās pupiņas Rimi 400g (240g bez šķidruma)",
+      "price_eur": 0.89,
+      "pack_g": 240
+    },
+    {
+      "store": "maxima",
+      "ingredient": "tofu",
+      "product_id": "sample-maxima-tofu",
+      "name": "Tofu 250g",
+      "price_eur": 2.29,
+      "pack_g": 250,
+      "allergens": [
+        "soy"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "tofu",
+      "product_id": "sample-rimi-tofu",
+      "name": "Tofu dabīgais 250g",
+      "price_eur": 2.49,
+      "pack_g": 250,
+      "allergens": [
+        "soy"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "soy_drink",
+      "product_id": "sample-maxima-soy_drink",
+      "name": "Sojas dzēriens 1l",
+      "price_eur": 1.89,
+      "pack_g": 1000,
+      "allergens": [
+        "soy"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "soy_drink",
+      "product_id": "sample-rimi-soy_drink",
+      "name": "Sojas dzēriens Rimi 1l",
+      "price_eur": 1.79,
+      "pack_g": 1000,
+      "allergens": [
+        "soy"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "chicken_breast",
+      "product_id": "sample-maxima-chicken_breast",
+      "name": "Cāļa krūtiņas fileja 500g",
+      "price_eur": 4.15,
+      "pack_g": 500
+    },
+    {
+      "store": "rimi",
+      "ingredient": "chicken_breast",
+      "product_id": "sample-rimi-chicken_breast",
+      "name": "Cāļu krūtiņas filejas Rimi 500g",
+      "price_eur": 3.59,
+      "pack_g": 500
+    },
+    {
+      "store": "maxima",
+      "ingredient": "minced_meat",
+      "product_id": "sample-maxima-minced_meat",
+      "name": "Maltā gaļa cūkgaļas-liellopu 500g",
+      "price_eur": 3.99,
+      "pack_g": 500
+    },
+    {
+      "store": "rimi",
+      "ingredient": "minced_meat",
+      "product_id": "sample-rimi-minced_meat",
+      "name": "Maltā gaļa Rimi 500g",
+      "price_eur": 3.79,
+      "pack_g": 500
+    },
+    {
+      "store": "maxima",
+      "ingredient": "salmon",
+      "product_id": "sample-maxima-salmon",
+      "name": "Laša fileja ar ādu 250g",
+      "price_eur": 5.49,
+      "pack_g": 250,
+      "allergens": [
+        "fish"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "salmon",
+      "product_id": "sample-rimi-salmon",
+      "name": "Laša fileja Rimi 250g",
+      "price_eur": 5.99,
+      "pack_g": 250,
+      "allergens": [
+        "fish"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "tuna_can",
+      "product_id": "sample-maxima-tuna_can",
+      "name": "Tunzivs gabaliņi savā sulā 185g (140g bez šķidruma)",
+      "price_eur": 1.79,
+      "pack_g": 140,
+      "allergens": [
+        "fish"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "tuna_can",
+      "product_id": "sample-rimi-tuna_can",
+      "name": "Tunzivs savā sulā Rimi 185g (140g)",
+      "price_eur": 1.69,
+      "pack_g": 140,
+      "allergens": [
+        "fish"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "oil",
+      "product_id": "sample-maxima-oil",
+      "name": "Rapšu eļļa 1l",
+      "price_eur": 2.49,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "oil",
+      "product_id": "sample-rimi-oil",
+      "name": "Rapšu eļļa Rimi 1l",
+      "price_eur": 2.59,
+      "pack_g": 1000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "soy_sauce",
+      "product_id": "sample-maxima-soy_sauce",
+      "name": "Sojas mērce 150ml",
+      "price_eur": 1.49,
+      "pack_g": 150,
+      "allergens": [
+        "soy",
+        "gluten"
+      ]
+    },
+    {
+      "store": "rimi",
+      "ingredient": "soy_sauce",
+      "product_id": "sample-rimi-soy_sauce",
+      "name": "Sojas mērce Rimi 150ml",
+      "price_eur": 1.39,
+      "pack_g": 150,
+      "allergens": [
+        "soy",
+        "gluten"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "garlic",
+      "product_id": "sample-maxima-garlic",
+      "name": "Ķiploki 100g",
+      "price_eur": 0.79,
+      "pack_g": 100
+    },
+    {
+      "store": "rimi",
+      "ingredient": "garlic",
+      "product_id": "sample-rimi-garlic",
+      "name": "Ķiploki 100g",
+      "price_eur": 0.69,
+      "pack_g": 100
+    },
+    {
+      "store": "maxima",
+      "ingredient": "onion",
+      "product_id": "sample-maxima-onion",
+      "name": "Sīpoli 1kg",
+      "price_eur": 0.99,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "onion",
+      "product_id": "sample-rimi-onion",
+      "name": "Sīpoli Rimi 1kg",
+      "price_eur": 0.95,
+      "pack_g": 1000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "carrots",
+      "product_id": "sample-maxima-carrots",
+      "name": "Burkāni 1kg",
+      "price_eur": 0.89,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "carrots",
+      "product_id": "sample-rimi-carrots",
+      "name": "Burkāni Latvijas 1kg",
+      "price_eur": 0.85,
+      "pack_g": 1000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "cabbage",
+      "product_id": "sample-maxima-cabbage",
+      "name": "Galviņkāposti kg",
+      "price_eur": 0.79,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "cabbage",
+      "product_id": "sample-rimi-cabbage",
+      "name": "Galviņkāposti kg",
+      "price_eur": 0.69,
+      "pack_g": 1000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "beetroot",
+      "product_id": "sample-maxima-beetroot",
+      "name": "Bietes 1kg",
+      "price_eur": 0.89,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "beetroot",
+      "product_id": "sample-rimi-beetroot",
+      "name": "Bietes Latvijas 1kg",
+      "price_eur": 0.79,
+      "pack_g": 1000
+    },
+    {
+      "store": "maxima",
+      "ingredient": "cucumber",
+      "product_id": "sample-maxima-cucumber",
+      "name": "Gurķi kg (1gab. ~300g)",
+      "price_eur": 1.19,
+      "pack_g": 300
+    },
+    {
+      "store": "rimi",
+      "ingredient": "cucumber",
+      "product_id": "sample-rimi-cucumber",
+      "name": "Gurķi garie 1gab. ~300g",
+      "price_eur": 1.09,
+      "pack_g": 300
+    },
+    {
+      "store": "maxima",
+      "ingredient": "bell_pepper",
+      "product_id": "sample-maxima-bell_pepper",
+      "name": "Paprika sarkanā kg (min. 0.5kg)",
+      "price_eur": 2.49,
+      "pack_g": 500
+    },
+    {
+      "store": "rimi",
+      "ingredient": "bell_pepper",
+      "product_id": "sample-rimi-bell_pepper",
+      "name": "Paprika sarkanā 500g",
+      "price_eur": 2.29,
+      "pack_g": 500
+    },
+    {
+      "store": "maxima",
+      "ingredient": "mushrooms",
+      "product_id": "sample-maxima-mushrooms",
+      "name": "Šampinjoni 400g",
+      "price_eur": 1.99,
+      "pack_g": 400
+    },
+    {
+      "store": "rimi",
+      "ingredient": "mushrooms",
+      "product_id": "sample-rimi-mushrooms",
+      "name": "Šampinjoni Rimi 400g",
+      "price_eur": 2.19,
+      "pack_g": 400
+    },
+    {
+      "store": "maxima",
+      "ingredient": "tomatoes_can",
+      "product_id": "sample-maxima-tomatoes_can",
+      "name": "Smalcināti tomāti 400g",
+      "price_eur": 0.89,
+      "pack_g": 400
+    },
+    {
+      "store": "rimi",
+      "ingredient": "tomatoes_can",
+      "product_id": "sample-rimi-tomatoes_can",
+      "name": "Tomāti konservēti smalcināti Rimi 400g",
+      "price_eur": 0.85,
+      "pack_g": 400
+    },
+    {
+      "store": "maxima",
+      "ingredient": "broccoli_frozen",
+      "product_id": "sample-maxima-broccoli_frozen",
+      "name": "Brokoļi saldēti 400g",
+      "price_eur": 1.49,
+      "pack_g": 400
+    },
+    {
+      "store": "rimi",
+      "ingredient": "broccoli_frozen",
+      "product_id": "sample-rimi-broccoli_frozen",
+      "name": "Brokoļi saldēti Rimi 400g",
+      "price_eur": 1.59,
+      "pack_g": 400
+    },
+    {
+      "store": "maxima",
+      "ingredient": "mixed_veg_frozen",
+      "product_id": "sample-maxima-mixed_veg_frozen",
+      "name": "Dārzeņu maisījums saldēts 400g",
+      "price_eur": 1.39,
+      "pack_g": 400
+    },
+    {
+      "store": "rimi",
+      "ingredient": "mixed_veg_frozen",
+      "product_id": "sample-rimi-mixed_veg_frozen",
+      "name": "Dārzeņu maisījums Rimi 400g",
+      "price_eur": 1.29,
+      "pack_g": 400
+    },
+    {
+      "store": "maxima",
+      "ingredient": "spinach_frozen",
+      "product_id": "sample-maxima-spinach_frozen",
+      "name": "Spināti saldēti 400g",
+      "price_eur": 1.59,
+      "pack_g": 400
+    },
+    {
+      "store": "rimi",
+      "ingredient": "spinach_frozen",
+      "product_id": "sample-rimi-spinach_frozen",
+      "name": "Spināti saldēti Rimi 400g",
+      "price_eur": 1.49,
+      "pack_g": 400
+    },
+    {
+      "store": "maxima",
+      "ingredient": "peas_frozen",
+      "product_id": "sample-maxima-peas_frozen",
+      "name": "Zaļie zirnīši saldēti 400g",
+      "price_eur": 1.29,
+      "pack_g": 400
+    },
+    {
+      "store": "rimi",
+      "ingredient": "peas_frozen",
+      "product_id": "sample-rimi-peas_frozen",
+      "name": "Zaļie zirnīši Rimi 400g",
+      "price_eur": 1.19,
+      "pack_g": 400
+    },
+    {
+      "store": "maxima",
+      "ingredient": "chicken_breast",
+      "product_id": "sample-maxima-chicken_breast-1000",
+      "name": "Cāļa fileja bez antibiotikām kg (min. 1kg)",
+      "price_eur": 6.99,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "chicken_breast",
+      "product_id": "sample-rimi-chicken_breast-1000",
+      "name": "Cāļu krūtiņas filejas Rimi kg",
+      "price_eur": 5.69,
+      "pack_g": 1000
+    },
+    {
+      "store": "rimi",
+      "ingredient": "oats",
+      "product_id": "sample-rimi-oats-1000",
+      "name": "Auzu pārslas Rimi 1kg",
+      "price_eur": 1.79,
+      "pack_g": 1000,
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "store": "maxima",
+      "ingredient": "tomatoes_can",
+      "product_id": "sample-maxima-tomatoes_can-800",
+      "name": "Smalcināti tomāti 2x400g",
+      "price_eur": 1.59,
+      "pack_g": 800
+    },
+    {
+      "store": "rimi",
+      "ingredient": "eggs",
+      "product_id": "sample-rimi-eggs-1800",
+      "name": "Olas M Rimi 30gab.",
+      "price_eur": 7.49,
+      "pack_g": 1800,
+      "allergens": [
+        "eggs"
+      ]
+    }
+  ]
+}

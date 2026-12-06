@@ -1,0 +1,755 @@
+[
+  {
+    "key": "oat_banana_pb",
+    "name": "Oatmeal with banana and peanut butter",
+    "meal": "breakfast",
+    "minutes": 10,
+    "ingredients": {
+      "oats": 70,
+      "milk": 200,
+      "banana": 100,
+      "peanut_butter": 15
+    },
+    "steps": [
+      "Put the oats and the milk in a pot.",
+      "Cook the mixture on moderate heat for 5 minutes and mix it regularly.",
+      "Cut the banana into thin pieces.",
+      "Put the banana and the peanut butter on the oats."
+    ]
+  },
+  {
+    "key": "vegan_oat_berries",
+    "name": "Soy milk oatmeal with berries and seeds",
+    "meal": "breakfast",
+    "minutes": 10,
+    "ingredients": {
+      "oats": 70,
+      "soy_drink": 220,
+      "berries_frozen": 100,
+      "sunflower_seeds": 15
+    },
+    "steps": [
+      "Put the oats and the soy drink in a pot.",
+      "Cook the mixture on moderate heat for 5 minutes and mix it regularly.",
+      "Add the frozen berries. Mix the oats until the berries are soft.",
+      "Put the sunflower seeds on the oats."
+    ]
+  },
+  {
+    "key": "yogurt_bowl",
+    "name": "Greek yogurt bowl with berries and walnuts",
+    "meal": "breakfast",
+    "minutes": 5,
+    "ingredients": {
+      "greek_yogurt": 200,
+      "berries_frozen": 80,
+      "oats": 30,
+      "walnuts": 15
+    },
+    "steps": [
+      "Put the frozen berries in a small bowl.",
+      "Put the bowl in the microwave oven. Operate the microwave oven for 30 seconds.",
+      "Put the Greek yogurt in a large bowl. Add the oats and the berries.",
+      "Cut the walnuts into small pieces. Put the walnuts on the yogurt."
+    ]
+  },
+  {
+    "key": "eggs_rye_toast",
+    "name": "Scrambled eggs on rye toast",
+    "meal": "breakfast",
+    "minutes": 10,
+    "ingredients": {
+      "eggs": 120,
+      "rye_bread": 80,
+      "bell_pepper": 50,
+      "oil": 5
+    },
+    "steps": [
+      "Cut the bell pepper into small pieces.",
+      "Break the eggs into a bowl. Mix the eggs with a fork.",
+      "Put the oil in a pan on moderate heat. Cook the bell pepper in the oil for 2 minutes.",
+      "Add the eggs to the pan. Mix the eggs slowly until they are solid.",
+      "Make toast from the rye bread. Put the eggs on the toast."
+    ]
+  },
+  {
+    "key": "cottage_cheese_apple",
+    "name": "Cottage cheese with apple and seeds",
+    "meal": "breakfast",
+    "minutes": 5,
+    "ingredients": {
+      "cottage_cheese": 200,
+      "apple": 150,
+      "sunflower_seeds": 10
+    },
+    "steps": [
+      "Cut the apple into small pieces.",
+      "Mix the apple with the cottage cheese in a bowl.",
+      "Put the sunflower seeds on the cottage cheese."
+    ]
+  },
+  {
+    "key": "tofu_scramble_toast",
+    "name": "Tofu scramble with spinach on toast",
+    "meal": "breakfast",
+    "minutes": 15,
+    "ingredients": {
+      "tofu": 150,
+      "spinach_frozen": 80,
+      "onion": 30,
+      "oil": 5,
+      "rye_bread": 60
+    },
+    "steps": [
+      "Cut the onion into small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the onion in the oil for 3 minutes.",
+      "Use a fork to break the tofu into small pieces. Add the tofu and the frozen spinach to the pan.",
+      "Cook the mixture for 5 minutes and mix it regularly.",
+      "Add salt, black pepper and turmeric.",
+      "Make toast from the rye bread. Put the tofu on the toast."
+    ]
+  },
+  {
+    "key": "buckwheat_milk_apple",
+    "name": "Buckwheat porridge with milk and apple",
+    "meal": "breakfast",
+    "minutes": 15,
+    "ingredients": {
+      "buckwheat": 70,
+      "milk": 200,
+      "apple": 120
+    },
+    "steps": [
+      "Put the buckwheat and 150 ml of water in a pot.",
+      "Cook the buckwheat on low heat for 12 minutes.",
+      "Add the milk. Cook the mixture for 2 more minutes.",
+      "Use a grater to cut the apple into small pieces.",
+      "Put the apple and some cinnamon on the buckwheat."
+    ]
+  },
+  {
+    "key": "pb_banana_toast",
+    "name": "Peanut butter and banana toast",
+    "meal": "breakfast",
+    "minutes": 5,
+    "ingredients": {
+      "rye_bread": 80,
+      "peanut_butter": 20,
+      "banana": 100
+    },
+    "steps": [
+      "Make toast from the rye bread.",
+      "Apply the peanut butter to the toast.",
+      "Cut the banana into thin pieces. Put the banana on the peanut butter."
+    ]
+  },
+  {
+    "key": "kefir_smoothie",
+    "name": "Kefir, banana and berry smoothie with oats",
+    "meal": "breakfast",
+    "minutes": 5,
+    "ingredients": {
+      "kefir": 300,
+      "banana": 100,
+      "berries_frozen": 50,
+      "oats": 30
+    },
+    "steps": [
+      "Put the kefir, the banana, the frozen berries and the oats in a blender.",
+      "Operate the blender until the mixture is smooth."
+    ]
+  },
+  {
+    "key": "veggie_omelette",
+    "name": "Mushroom and spinach omelet",
+    "meal": "breakfast",
+    "minutes": 15,
+    "ingredients": {
+      "eggs": 180,
+      "mushrooms": 60,
+      "spinach_frozen": 50,
+      "cheese": 20,
+      "oil": 5
+    },
+    "steps": [
+      "Cut the mushrooms into thin pieces.",
+      "Break the eggs into a bowl. Mix the eggs with a fork.",
+      "Put the oil in a pan on moderate heat. Cook the mushrooms and the frozen spinach in the oil for 4 minutes.",
+      "Add the eggs to the pan. Set the stove to low heat.",
+      "Cook the eggs until they are solid.",
+      "Use a grater to cut the cheese into small pieces. Put the cheese on the eggs.",
+      "Fold the omelet."
+    ]
+  },
+  {
+    "key": "buckwheat_soy_berries",
+    "name": "Buckwheat with soy drink and berries",
+    "meal": "breakfast",
+    "minutes": 15,
+    "ingredients": {
+      "buckwheat": 70,
+      "soy_drink": 200,
+      "berries_frozen": 100
+    },
+    "steps": [
+      "Put the buckwheat and 150 ml of water in a pot.",
+      "Cook the buckwheat on low heat for 12 minutes.",
+      "Add the soy drink. Cook the mixture for 2 more minutes.",
+      "Add the frozen berries. Mix the buckwheat until the berries are soft."
+    ]
+  },
+  {
+    "key": "pb_berry_smoothie",
+    "name": "Banana, berry and peanut butter soy smoothie",
+    "meal": "breakfast",
+    "minutes": 5,
+    "ingredients": {
+      "soy_drink": 250,
+      "banana": 100,
+      "berries_frozen": 80,
+      "peanut_butter": 15
+    },
+    "steps": [
+      "Put the soy drink, the banana, the frozen berries and the peanut butter in a blender.",
+      "Operate the blender until the mixture is smooth."
+    ]
+  },
+  {
+    "key": "tofu_potato_hash",
+    "name": "Tofu and potato hash",
+    "meal": "breakfast",
+    "minutes": 20,
+    "ingredients": {
+      "tofu": 150,
+      "potatoes": 200,
+      "spinach_frozen": 60,
+      "onion": 30,
+      "oil": 8
+    },
+    "steps": [
+      "Cut the potatoes into small pieces.",
+      "Cook the potatoes in water for 8 minutes. Drain the potatoes.",
+      "Cut the onion into small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the onion and the potatoes in the oil until they are brown.",
+      "Use a fork to break the tofu into small pieces. Add the tofu and the frozen spinach to the pan.",
+      "Cook the mixture for 5 minutes. Add salt and black pepper."
+    ]
+  },
+  {
+    "key": "red_lentil_soup",
+    "name": "Red lentil and tomato soup with rye bread",
+    "meal": "lunch",
+    "minutes": 30,
+    "ingredients": {
+      "red_lentils": 80,
+      "carrots": 80,
+      "onion": 50,
+      "tomatoes_can": 150,
+      "oil": 5,
+      "rye_bread": 50
+    },
+    "steps": [
+      "Cut the onion and the carrots into small pieces.",
+      "Put the oil in a pot on moderate heat. Cook the onion and the carrots in the oil for 5 minutes.",
+      "Add the red lentils, the tomatoes and 400 ml of water.",
+      "Cook the soup on low heat for 20 minutes.",
+      "Add salt, black pepper and cumin.",
+      "If you want a smooth soup, mix the soup in a blender.",
+      "Eat the soup with the rye bread."
+    ]
+  },
+  {
+    "key": "chickpea_wrap",
+    "name": "Chickpea and vegetable wrap with yogurt",
+    "meal": "lunch",
+    "minutes": 10,
+    "ingredients": {
+      "tortilla": 70,
+      "chickpeas_can": 120,
+      "cucumber": 60,
+      "bell_pepper": 60,
+      "greek_yogurt": 40
+    },
+    "steps": [
+      "Drain the chickpeas. Use a fork to break the chickpeas into small pieces.",
+      "Mix the chickpeas with 1 tablespoon of the Greek yogurt. Add salt and black pepper.",
+      "Cut the cucumber and the bell pepper into thin strips.",
+      "Put the chickpeas, the vegetables and the remaining yogurt on the tortillas.",
+      "Fold the tortillas."
+    ]
+  },
+  {
+    "key": "tuna_pasta_salad",
+    "name": "Tuna pasta salad",
+    "meal": "lunch",
+    "minutes": 15,
+    "ingredients": {
+      "pasta": 80,
+      "tuna_can": 100,
+      "cucumber": 80,
+      "bell_pepper": 60,
+      "oil": 5
+    },
+    "steps": [
+      "Cook the pasta in water for the time that the label shows.",
+      "Drain the pasta. Flush the pasta with cold water.",
+      "Cut the cucumber and the bell pepper into small pieces.",
+      "Drain the tuna.",
+      "Mix the pasta, the tuna, the vegetables and the oil in a bowl.",
+      "Add salt and black pepper."
+    ]
+  },
+  {
+    "key": "chicken_rice_broccoli",
+    "name": "Chicken, rice and broccoli bowl",
+    "meal": "lunch",
+    "minutes": 25,
+    "ingredients": {
+      "chicken_breast": 150,
+      "rice": 75,
+      "broccoli_frozen": 150,
+      "soy_sauce": 10,
+      "oil": 5
+    },
+    "steps": [
+      "Cook the rice in water for the time that the label shows.",
+      "Cut the chicken breast into thin strips.",
+      "Put the oil in a pan on moderate heat. Cook the chicken breast in the oil for 6 to 7 minutes.",
+      "Make sure that the chicken breast is fully cooked and not pink in the middle.",
+      "Cook the frozen broccoli in a small quantity of water for 5 minutes. Drain the broccoli.",
+      "Put the rice, the chicken breast and the broccoli in a bowl. Add the soy sauce."
+    ]
+  },
+  {
+    "key": "cabbage_soup",
+    "name": "Fresh cabbage and potato soup",
+    "meal": "lunch",
+    "minutes": 35,
+    "ingredients": {
+      "cabbage": 150,
+      "potatoes": 150,
+      "carrots": 60,
+      "onion": 40,
+      "oil": 5,
+      "rye_bread": 50
+    },
+    "steps": [
+      "Cut the onion and the carrots into small pieces.",
+      "Put the oil in a pot on moderate heat. Cook the onion and the carrots in the oil for 5 minutes.",
+      "Cut the potatoes into small pieces. Cut the cabbage into thin strips.",
+      "Add the potatoes, the cabbage, 1 bay leaf and 500 ml of water to the pot.",
+      "Cook the soup on low heat for 25 minutes.",
+      "Remove the bay leaf. Add salt and black pepper.",
+      "Eat the soup with the rye bread."
+    ]
+  },
+  {
+    "key": "bean_chili",
+    "name": "Bean chili with rice",
+    "meal": "lunch",
+    "minutes": 30,
+    "ingredients": {
+      "kidney_beans_can": 150,
+      "tomatoes_can": 150,
+      "onion": 50,
+      "bell_pepper": 60,
+      "rice": 60,
+      "oil": 5
+    },
+    "steps": [
+      "Cook the rice in water for the time that the label shows.",
+      "Cut the onion and the bell pepper into small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the onion and the bell pepper in the oil for 5 minutes.",
+      "Drain the kidney beans. Add the kidney beans and the tomatoes to the pan.",
+      "Add paprika, cumin, chili powder and salt.",
+      "Cook the chili on low heat for 15 minutes.",
+      "Eat the chili with the rice."
+    ]
+  },
+  {
+    "key": "egg_fried_rice",
+    "name": "Egg fried rice with peas and carrot",
+    "meal": "lunch",
+    "minutes": 20,
+    "ingredients": {
+      "rice": 75,
+      "eggs": 120,
+      "peas_frozen": 80,
+      "carrots": 50,
+      "soy_sauce": 10,
+      "oil": 8
+    },
+    "steps": [
+      "Cook the rice in water for the time that the label shows. If possible, do this step on the previous day.",
+      "Cut the carrots into small pieces.",
+      "Put the oil in a pan on high heat. Cook the carrots and the frozen peas in the oil for 4 minutes.",
+      "Move the vegetables to one side of the pan.",
+      "Break the eggs into the pan. Mix the eggs until they are solid.",
+      "Add the rice and the soy sauce. Cook the mixture for 3 minutes and mix it frequently."
+    ]
+  },
+  {
+    "key": "buckwheat_mushrooms",
+    "name": "Buckwheat with fried mushrooms and peas",
+    "meal": "lunch",
+    "minutes": 25,
+    "ingredients": {
+      "buckwheat": 80,
+      "mushrooms": 150,
+      "onion": 50,
+      "peas_frozen": 60,
+      "oil": 8
+    },
+    "steps": [
+      "Put the buckwheat and 160 ml of water in a pot. Cook the buckwheat on low heat for 12 minutes.",
+      "Cut the onion and the mushrooms into small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the onion and the mushrooms in the oil for 8 minutes.",
+      "Add the frozen peas. Cook the mixture for 3 more minutes.",
+      "Mix the buckwheat with the mushrooms. Add salt and black pepper."
+    ]
+  },
+  {
+    "key": "beet_chickpea_salad",
+    "name": "Beetroot and chickpea salad with cheese and walnuts",
+    "meal": "lunch",
+    "minutes": 15,
+    "ingredients": {
+      "beetroot": 150,
+      "chickpeas_can": 120,
+      "walnuts": 15,
+      "cheese": 30,
+      "oil": 8
+    },
+    "steps": [
+      "If the beetroot is not cooked, cook the beetroot in water for 40 minutes.",
+      "Let the beetroot become cool. Remove the skin from the beetroot.",
+      "Cut the beetroot and the cheese into small pieces.",
+      "Drain the chickpeas. Cut the walnuts into small pieces.",
+      "Mix the beetroot, the cheese, the chickpeas and the walnuts with the oil.",
+      "Add salt and black pepper."
+    ]
+  },
+  {
+    "key": "chicken_wrap",
+    "name": "Chicken and vegetable wrap",
+    "meal": "lunch",
+    "minutes": 20,
+    "ingredients": {
+      "tortilla": 70,
+      "chicken_breast": 120,
+      "cucumber": 60,
+      "bell_pepper": 50,
+      "greek_yogurt": 40,
+      "oil": 5
+    },
+    "steps": [
+      "Cut the chicken breast into thin strips.",
+      "Put the oil in a pan on moderate heat. Cook the chicken breast in the oil for 6 to 7 minutes.",
+      "Make sure that the chicken breast is fully cooked and not pink in the middle.",
+      "Add paprika and salt to the chicken breast.",
+      "Cut the cucumber and the bell pepper into thin strips.",
+      "Put the chicken breast, the vegetables and the Greek yogurt on the tortillas. Fold the tortillas."
+    ]
+  },
+  {
+    "key": "potato_bean_salad",
+    "name": "Warm potato, bean and cucumber salad",
+    "meal": "lunch",
+    "minutes": 25,
+    "ingredients": {
+      "potatoes": 250,
+      "kidney_beans_can": 120,
+      "cucumber": 80,
+      "onion": 30,
+      "oil": 8
+    },
+    "steps": [
+      "Cook the potatoes in water for 20 minutes or until they are soft.",
+      "Drain the potatoes. Cut the potatoes into large pieces.",
+      "Drain the kidney beans. Cut the cucumber and the onion into small pieces.",
+      "Mix the potatoes, the kidney beans, the cucumber and the onion with the oil.",
+      "Add salt and black pepper."
+    ]
+  },
+  {
+    "key": "salmon_potatoes",
+    "name": "Baked salmon with potatoes and broccoli",
+    "meal": "dinner",
+    "minutes": 35,
+    "ingredients": {
+      "salmon": 150,
+      "potatoes": 250,
+      "broccoli_frozen": 150,
+      "oil": 5
+    },
+    "steps": [
+      "Set the oven to 200 °C.",
+      "Cut the potatoes into 2 equal parts. Mix the potatoes with the oil and some salt.",
+      "Put the potatoes on an oven tray. Cook the potatoes in the oven for 15 minutes.",
+      "Put the salmon on the tray. Cook the salmon and the potatoes for 15 more minutes.",
+      "Cook the frozen broccoli in a small quantity of water for 5 minutes. Drain the broccoli."
+    ]
+  },
+  {
+    "key": "bolognese",
+    "name": "Spaghetti bolognese",
+    "meal": "dinner",
+    "minutes": 30,
+    "ingredients": {
+      "pasta": 90,
+      "minced_meat": 120,
+      "tomatoes_can": 150,
+      "onion": 50,
+      "carrots": 50,
+      "oil": 5
+    },
+    "steps": [
+      "Cut the onion into small pieces. Use a grater to cut the carrots into small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the onion and the carrots in the oil for 4 minutes.",
+      "Add the minced meat. Cook the minced meat until it is brown.",
+      "Add the tomatoes. Cook the sauce on low heat for 15 minutes.",
+      "Add salt and black pepper.",
+      "Cook the pasta in water for the time that the label shows.",
+      "Drain the pasta. Put the sauce on the pasta."
+    ]
+  },
+  {
+    "key": "lentil_bolognese",
+    "name": "Lentil bolognese",
+    "meal": "dinner",
+    "minutes": 30,
+    "ingredients": {
+      "pasta": 90,
+      "red_lentils": 60,
+      "tomatoes_can": 150,
+      "onion": 50,
+      "carrots": 50,
+      "oil": 5
+    },
+    "steps": [
+      "Cut the onion into small pieces. Use a grater to cut the carrots into small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the onion and the carrots in the oil for 4 minutes.",
+      "Add the red lentils, the tomatoes and 200 ml of water.",
+      "Cook the sauce on low heat for 20 minutes.",
+      "Add salt and black pepper.",
+      "Cook the pasta in water for the time that the label shows.",
+      "Drain the pasta. Put the sauce on the pasta."
+    ]
+  },
+  {
+    "key": "chicken_stirfry",
+    "name": "Chicken and vegetable stir-fry with rice",
+    "meal": "dinner",
+    "minutes": 25,
+    "ingredients": {
+      "chicken_breast": 150,
+      "mixed_veg_frozen": 200,
+      "rice": 75,
+      "soy_sauce": 15,
+      "oil": 8
+    },
+    "steps": [
+      "Cook the rice in water for the time that the label shows.",
+      "Cut the chicken breast into thin strips.",
+      "Put the oil in a pan on high heat. Cook the chicken breast in the oil for 6 minutes and mix it frequently.",
+      "Add the frozen vegetables. Cook the mixture for 5 more minutes.",
+      "Make sure that the chicken breast is fully cooked and not pink in the middle.",
+      "Add the soy sauce. Eat the stir-fry with the rice."
+    ]
+  },
+  {
+    "key": "tofu_stirfry",
+    "name": "Tofu and vegetable stir-fry with rice",
+    "meal": "dinner",
+    "minutes": 25,
+    "ingredients": {
+      "tofu": 180,
+      "mixed_veg_frozen": 200,
+      "rice": 75,
+      "soy_sauce": 15,
+      "oil": 8
+    },
+    "steps": [
+      "Cook the rice in water for the time that the label shows.",
+      "Cut the tofu into small pieces.",
+      "Put the oil in a pan on high heat. Cook the tofu in the oil until it is brown.",
+      "Add the frozen vegetables. Cook the mixture for 5 more minutes.",
+      "Add the soy sauce. Eat the stir-fry with the rice."
+    ]
+  },
+  {
+    "key": "chickpea_curry",
+    "name": "Chickpea and spinach curry with rice",
+    "meal": "dinner",
+    "minutes": 30,
+    "ingredients": {
+      "chickpeas_can": 180,
+      "tomatoes_can": 150,
+      "spinach_frozen": 100,
+      "onion": 50,
+      "rice": 70,
+      "oil": 8
+    },
+    "steps": [
+      "Cook the rice in water for the time that the label shows.",
+      "Cut the onion into small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the onion with 1 teaspoon of curry powder for 4 minutes.",
+      "Drain the chickpeas. Add the chickpeas and the tomatoes to the pan.",
+      "Cook the curry on low heat for 10 minutes.",
+      "Add the frozen spinach. Cook the curry until the spinach is hot.",
+      "Add salt. Eat the curry with the rice."
+    ]
+  },
+  {
+    "key": "meatballs_buckwheat",
+    "name": "Meatballs with buckwheat and cabbage salad",
+    "meal": "dinner",
+    "minutes": 35,
+    "ingredients": {
+      "minced_meat": 150,
+      "buckwheat": 70,
+      "cabbage": 120,
+      "carrots": 50,
+      "oil": 8
+    },
+    "steps": [
+      "Put the buckwheat and 140 ml of water in a pot. Cook the buckwheat on low heat for 12 minutes.",
+      "Mix the minced meat with salt and black pepper.",
+      "Make small meatballs from the minced meat.",
+      "Put the oil in a pan on moderate heat. Cook the meatballs in the oil for 10 to 12 minutes and turn them regularly.",
+      "Make sure that the meatballs are fully cooked and not pink in the middle.",
+      "Cut the cabbage into thin strips. Use a grater to cut the carrots into small pieces.",
+      "Mix the cabbage and the carrots with salt and a small quantity of oil."
+    ]
+  },
+  {
+    "key": "mushroom_spinach_pasta",
+    "name": "Mushroom and spinach pasta with cheese",
+    "meal": "dinner",
+    "minutes": 25,
+    "ingredients": {
+      "pasta": 90,
+      "mushrooms": 150,
+      "spinach_frozen": 80,
+      "cheese": 30,
+      "garlic": 5,
+      "oil": 8
+    },
+    "steps": [
+      "Cook the pasta in water for the time that the label shows.",
+      "Cut the mushrooms into thin pieces. Cut the garlic into very small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the mushrooms and the garlic in the oil for 6 minutes.",
+      "Add the frozen spinach. Cook the mixture until the spinach is hot.",
+      "Drain the pasta. Mix the pasta with the mushrooms and the spinach.",
+      "Use a grater to cut the cheese into small pieces. Put the cheese on the pasta."
+    ]
+  },
+  {
+    "key": "shakshuka",
+    "name": "Shakshuka with rye bread",
+    "meal": "dinner",
+    "minutes": 25,
+    "ingredients": {
+      "eggs": 180,
+      "tomatoes_can": 200,
+      "bell_pepper": 80,
+      "onion": 50,
+      "oil": 8,
+      "rye_bread": 60
+    },
+    "steps": [
+      "Cut the onion and the bell pepper into small pieces.",
+      "Put the oil in a pan on moderate heat. Cook the onion and the bell pepper in the oil for 5 minutes.",
+      "Add the tomatoes and paprika. Cook the sauce on low heat for 10 minutes.",
+      "Make 1 hole in the sauce for each egg. Break 1 egg into each hole.",
+      "Put a lid on the pan. Cook the eggs for 6 to 8 minutes.",
+      "Eat the shakshuka with the rye bread."
+    ]
+  },
+  {
+    "key": "chicken_potato_tray",
+    "name": "Oven chicken with potatoes and carrots",
+    "meal": "dinner",
+    "minutes": 45,
+    "ingredients": {
+      "chicken_breast": 160,
+      "potatoes": 250,
+      "carrots": 120,
+      "oil": 8
+    },
+    "steps": [
+      "Set the oven to 200 °C.",
+      "Cut the potatoes and the carrots into large pieces. Mix the vegetables with the oil and some salt.",
+      "Put the vegetables on an oven tray. Cook the vegetables in the oven for 20 minutes.",
+      "Add salt and paprika to the chicken breast. Put the chicken breast on the tray.",
+      "Cook the chicken breast and the vegetables for 20 more minutes.",
+      "Make sure that the chicken breast is fully cooked and not pink in the middle."
+    ]
+  },
+  {
+    "key": "bean_potato_stew",
+    "name": "Bean, potato and tomato stew",
+    "meal": "dinner",
+    "minutes": 35,
+    "ingredients": {
+      "kidney_beans_can": 150,
+      "potatoes": 200,
+      "carrots": 80,
+      "onion": 50,
+      "tomatoes_can": 150,
+      "oil": 5
+    },
+    "steps": [
+      "Cut the onion, the carrots and the potatoes into small pieces.",
+      "Put the oil in a pot on moderate heat. Cook the onion and the carrots in the oil for 5 minutes.",
+      "Add the potatoes, the tomatoes and 200 ml of water.",
+      "Cook the stew on low heat for 20 minutes.",
+      "Drain the kidney beans. Add the kidney beans to the stew.",
+      "Cook the stew for 5 more minutes. Add salt and black pepper."
+    ]
+  },
+  {
+    "key": "tuna_rice_bowl",
+    "name": "Tuna rice bowl with peas and cucumber",
+    "meal": "dinner",
+    "minutes": 20,
+    "ingredients": {
+      "tuna_can": 120,
+      "rice": 75,
+      "cucumber": 80,
+      "peas_frozen": 60,
+      "soy_sauce": 10,
+      "oil": 5
+    },
+    "steps": [
+      "Cook the rice in water for the time that the label shows.",
+      "Add the frozen peas to the rice 3 minutes before the rice is cooked.",
+      "Drain the tuna. Cut the cucumber into thin pieces.",
+      "Put the rice and the peas in a bowl. Put the tuna and the cucumber on the rice.",
+      "Add the soy sauce and the oil."
+    ]
+  },
+  {
+    "key": "lentil_veg_curry",
+    "name": "Red lentil and vegetable dal with rice",
+    "meal": "dinner",
+    "minutes": 30,
+    "ingredients": {
+      "red_lentils": 80,
+      "mixed_veg_frozen": 150,
+      "onion": 50,
+      "tomatoes_can": 100,
+      "rice": 60,
+      "oil": 8
+    },
+    "steps": [
+      "Cook the rice in water for the time that the label shows.",
+      "Cut the onion into small pieces.",
+      "Put the oil in a pot on moderate heat. Cook the onion with 1 teaspoon of curry powder for 4 minutes.",
+      "Add the red lentils, the tomatoes and 300 ml of water.",
+      "Cook the dal on low heat for 15 minutes.",
+      "Add the frozen vegetables. Cook the dal for 5 more minutes.",
+      "Add salt. Eat the dal with the rice."
+    ]
+  }
+]

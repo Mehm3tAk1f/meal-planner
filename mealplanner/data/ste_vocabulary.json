@@ -1,0 +1,99 @@
+{
+  "standard": "ASD-STE100 Issue 9",
+  "approved": {
+    "verbs": [
+      "add", "apply", "be", "become", "break", "burn", "cut", "do", "drain", "eat",
+      "flush", "fold", "let", "make", "mix", "move", "operate", "put", "remove", "set",
+      "show", "touch", "turn", "use", "want"
+    ],
+    "nouns": [
+      "heat", "hole", "middle", "mixture", "part", "piece", "quantity", "side", "step",
+      "strip", "surface", "time"
+    ],
+    "adjectives": [
+      "cold", "cool", "each", "equal", "high", "hot", "large", "low", "moderate", "more",
+      "possible", "previous", "remaining", "small", "smooth", "soft", "solid", "some",
+      "sure", "thin"
+    ],
+    "adverbs": ["frequently", "fully", "not", "regularly", "slowly", "very"],
+    "other": [
+      "a", "an", "and", "before", "can", "for", "from", "if", "in", "into", "it", "of",
+      "on", "one", "or", "that", "the", "them", "they", "this", "to", "until", "when",
+      "with", "you"
+    ]
+  },
+  "forms": {
+    "is": "be",
+    "are": "be",
+    "cooked": "cook",
+    "shows": "show"
+  },
+  "technical_verbs": {
+    "cook": "TV3. STE has no approved verb for making food hot, so the recipes declare this one."
+  },
+  "technical_nouns": {
+    "TN3 tools and equipment": [
+      "blender", "bowl", "fork", "grater", "label", "lid", "microwave oven", "oven",
+      "oven glove", "oven tray", "pan", "pot", "stove", "tray"
+    ],
+    "TN4 materials": ["oil", "water"],
+    "TN9 numbers and units": ["°C", "ml", "minute", "second", "tablespoon", "teaspoon"],
+    "TN13 food": [
+      "apple", "banana", "bay leaf", "beetroot", "bell pepper", "berry", "black pepper",
+      "broccoli", "buckwheat", "cabbage", "carrot", "cheese", "chicken breast", "chickpea",
+      "chili", "chili powder", "cinnamon", "cottage cheese", "cucumber", "cumin", "curry",
+      "curry powder", "dal", "egg", "frozen berry", "frozen broccoli", "frozen pea",
+      "frozen spinach", "frozen vegetable", "garlic", "Greek yogurt", "kefir",
+      "kidney bean", "meatball", "milk", "minced meat", "mushroom", "oats", "omelet",
+      "onion", "paprika", "pasta", "pea", "peanut butter", "potato", "red lentil", "rice",
+      "rye bread", "salmon", "salt", "sauce", "shakshuka", "skin", "soup", "soy drink",
+      "soy sauce", "spinach", "stew", "stir-fry", "sunflower seed", "toast", "tofu",
+      "tomato", "tortilla", "tuna", "turmeric", "vegetable", "walnut", "yogurt"
+    ],
+    "TN16 conditions": ["day"],
+    "TN17 colors": ["brown", "pink"]
+  },
+  "instead": {
+    "amount": "quantity",
+    "bake": "cook ... in the oven",
+    "beat": "mix ... with a fork",
+    "blend": "operate the blender",
+    "boil": "cook ... in water",
+    "both": "the 2",
+    "chop": "cut ... into small pieces",
+    "crumble": "break",
+    "dice": "cut ... into small pieces",
+    "drizzle": "add",
+    "enough": "sufficient",
+    "every": "each",
+    "few": "some",
+    "form": "make",
+    "fresh": "new",
+    "fry": "cook ... in the oil",
+    "gently": "slowly",
+    "golden": "brown",
+    "grate": "use a grater to cut",
+    "half": "2 equal parts",
+    "mash": "use a fork to break",
+    "medium": "moderate",
+    "old": "previous",
+    "over": "on",
+    "place": "put",
+    "pour": "put",
+    "ready": "say what to look for",
+    "rest": "remaining",
+    "rinse": "flush",
+    "roast": "cook ... in the oven",
+    "season": "add salt and black pepper",
+    "serve": "eat ... with",
+    "shred": "cut ... into thin strips",
+    "simmer": "cook ... on low heat",
+    "slice": "cut ... into thin pieces",
+    "soften": "make ... soft",
+    "sprinkle": "put ... on",
+    "stir": "mix",
+    "thaw": "let ... become soft",
+    "toss": "mix",
+    "wash": "flush"
+  }
+}

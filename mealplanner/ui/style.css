@@ -1,0 +1,63 @@
+/* The week and the shopping lists are plain HTML tables so they read like a printout. */
+
+table.week, table.receipt {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+table.week th, table.week td, table.receipt td {
+  border: none;
+  background: none;
+  text-align: left;
+  vertical-align: top;
+}
+
+table.week th {
+  padding: 0.4rem 0.75rem 0.4rem 0;
+  border-bottom: 2px solid #1d1f1c;
+  font-weight: 600;
+}
+
+table.week td {
+  padding: 0.55rem 0.75rem 0.55rem 0;
+  border-bottom: 1px solid #e2ddd2;
+}
+
+table.week td.day {
+  width: 7rem;
+  font-weight: 600;
+}
+
+.muted {
+  display: block;
+  color: #6f716b;
+  font-size: 0.82rem;
+}
+
+table.receipt td {
+  padding: 0.3rem 0;
+  border-bottom: 1px dotted #c3bdae;
+}
+
+table.receipt td.qty {
+  padding: 0.3rem 0.75rem;
+  white-space: nowrap;
+  color: #6f716b;
+}
+
+table.receipt td.eur {
+  text-align: right;
+  white-space: nowrap;
+}
+
+table.receipt tr.total td {
+  border-bottom: none;
+  border-top: 2px solid #1d1f1c;
+  padding-top: 0.45rem;
+  font-weight: 600;
+}
+
+table.receipt a {
+  color: inherit;
+}
